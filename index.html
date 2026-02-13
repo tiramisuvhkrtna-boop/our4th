@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>4 Tahun Kita 🤍</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --maroon:#7a1f3d;
+  --pink:#f6c1d1;
+  --cream:#fff4e6;
+  --soft:#fff9f5;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+  scroll-behavior:smooth;
+}
+
+body{
+  background:linear-gradient(180deg,var(--cream),var(--soft));
+  color:#4a2b2b;
+  overflow-x:hidden;
+}
+
+section{
+  min-height:100vh;
+  padding:70px 20px;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  opacity:0;
+  transform:translateY(50px);
+  transition:1.2s ease;
+}
+
+section.show{
+  opacity:1;
+  transform:translateY(0);
+}
+
+h1,h2{
+  color:var(--maroon);
+  margin-bottom:20px;
+}
+
+p{
+  max-width:700px;
+  line-height:1.9;
+  margin-bottom:15px;
+}
+
+button{
+  padding:12px 28px;
+  border:none;
+  border-radius:30px;
+  background:var(--maroon);
+  color:white;
+  cursor:pointer;
+  transition:.3s ease;
+  margin-top:20px;
+}
+
+button:hover{
+  transform:scale(1.07);
+  background:#5c142c;
+}
+
+.card{
+  background:white;
+  padding:25px;
+  border-radius:20px;
+  box-shadow:0 10px 25px rgba(0,0,0,0.08);
+  margin:15px;
+  transition:.4s ease;
+  cursor:pointer;
+}
+
+.card:hover{
+  transform:translateY(-8px);
+}
+
+.heart{
+  font-size:45px;
+  animation:float 3s infinite ease-in-out;
+}
+
+@keyframes float{
+  0%{transform:translateY(0);}
+  50%{transform:translateY(-15px);}
+  100%{transform:translateY(0);}
+}
+
+#surprise{
+  display:none;
+  background:linear-gradient(135deg,var(--pink),var(--cream));
+}
+
+.fade-in{
+  opacity:0;
+  transition:opacity 2s ease;
+}
+
+.fade-in.show{
+  opacity:1;
+}
+
+.secret-button{
+  background:none;
+  border:2px dashed var(--maroon);
+  color:var(--maroon);
+}
+</style>
+</head>
+
+<body>
+
+<!-- OPENING -->
+<section id="opening" class="show">
+  <div class="heart">❤️</div>
+  <h1>Untuk Satu Orang Spesial...</h1>
+  <p class="fade-in">
+    Ada satu ruang kecil di internet ini...  
+    yang cuma dibuat untuk kamu.  
+    Bukan untuk siapa-siapa.  
+    Hanya untuk kamu, yang sudah berjalan bersamaku 4 tahun ini.
+  </p>
+  <button onclick="nextSection()">Buka Hadiahnya ✨</button>
+</section>
+
+<!-- STORY -->
+<section id="story">
+  <h2>4 Tahun yang Tidak Terasa</h2>
+  <p>
+    Dari awal kenal yang masih canggung,  
+    dari chat yang kadang balasnya lama (iya kamu 😆),  
+    sampai akhirnya jadi tempat cerita paling nyaman.
+  </p>
+  <p>
+    Kita nggak selalu sempurna.  
+    Pernah beda pendapat, pernah salah paham,  
+    tapi entah kenapa selalu ada alasan untuk tetap memilih satu sama lain.
+  </p>
+</section>
+
+<!-- MOMENTS -->
+<section id="moments">
+  <h2>Momen Kecil yang Justru Paling Berarti</h2>
+
+  <div class="card">
+    <p>✨ Ketawa bareng karena hal receh yang cuma kita yang ngerti.</p>
+  </div>
+
+  <div class="card">
+    <p>✨ Ngobrol random sampai lupa waktu.</p>
+  </div>
+
+  <div class="card">
+    <p>✨ Cara kamu bilang “aku nggak apa-apa” padahal jelas butuh dipeluk.</p>
+  </div>
+
+  <div class="card">
+    <p>✨ Momen diem bareng tapi tetap nyaman.</p>
+  </div>
+</section>
+
+<!-- THINGS -->
+<section id="things">
+  <h2>Hal yang Diam-diam Aku Kagumi dari Kamu</h2>
+  <p>• Kesabaran kamu yang kadang lebih besar dari egoku.</p>
+  <p>• Cara kamu tetap jadi diri sendiri tanpa pura-pura.</p>
+  <p>• Cara kamu peduli meskipun nggak selalu ditunjukkan dengan kata-kata manis.</p>
+  <p>
+    Empat tahun ini ngajarin aku kalau cinta itu bukan cuma perasaan,  
+    tapi keputusan untuk tetap tinggal.
+  </p>
+</section>
+
+<!-- SECRET TRIGGER -->
+<section id="secret">
+  <h2>Kalau Kamu Sudah Sampai Sini...</h2>
+  <p>
+    Berarti kamu benar-benar membaca semuanya.  
+    Dan masih ada satu bagian terakhir.
+  </p>
+  <button class="secret-button" onclick="openSurprise()">
+    Klik Pelan-Pelan 🤍
+  </button>
+</section>
+
+<!-- SURPRISE -->
+<section id="surprise">
+  <h2>Terima Kasih Sudah 4 Tahun Ini</h2>
+  <p>
+    Terima kasih sudah sabar menghadapi aku.  
+    Terima kasih sudah bertahan saat keadaan tidak selalu mudah.
+  </p>
+  <p>
+    Aku nggak janji semuanya akan selalu sempurna.  
+    Tapi aku janji akan terus belajar jadi lebih baik untuk kita.
+  </p>
+  <p>
+    Semoga tahun ke-5, ke-6, dan seterusnya  
+    tetap ada kita yang saling menggenggam.
+  </p>
+  <p>
+    Happy 4th Anniversary 🤍  
+    Aku bersyukur banget punya kamu.
+  </p>
+</section>
+
+<script>
+function nextSection(){
+  document.getElementById("story").scrollIntoView({behavior:"smooth"});
+}
+
+function openSurprise(){
+  const surprise=document.getElementById("surprise");
+  surprise.style.display="flex";
+  setTimeout(()=>{
+    surprise.classList.add("show");
+  },100);
+  surprise.scrollIntoView({behavior:"smooth"});
+}
+
+const sections=document.querySelectorAll("section");
+
+window.addEventListener("scroll",()=>{
+  sections.forEach(sec=>{
+    const rect=sec.getBoundingClientRect();
+    if(rect.top < window.innerHeight-100){
+      sec.classList.add("show");
+    }
+  });
+});
+
+setTimeout(()=>{
+  document.querySelector(".fade-in").classList.add("show");
+},1200);
+</script>
+
+</body>
+</html>
